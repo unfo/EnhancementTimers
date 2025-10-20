@@ -1,0 +1,130 @@
+# .gitignore for C# / .NET / Unity / Visual Studio / Rider / VS Code
+# Generated to cover typical build artifacts, IDE/user files, OS files, NuGet packages, and Unity/BepInEx plugin outputs
+
+# Build artifacts
+bin/
+obj/
+[Bb]uild/
+/[Rr]elease/
+/[Dd]ebug/
+
+# Visual Studio files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+.history/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# DotCover
+*.dotCover
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+**/packages/*
+!**/packages/build/
+
+# Paket
+.paket/
+paket-files/
+
+# dotnet local tool cache
+.tool/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# MonoDevelop
+*.pidb
+*.userprefs
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+Builds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Unity auto-generated files
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb.meta
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Unity generated meta files
+*.pidb.meta
+
+# Crash reports
+sysinfo.txt
+crash\_info.txt
+
+# BepInEx and plugin-related
+# BepInEx build outputs and plugin publishes
+*.dll
+*.il2cpp
+*.pdb
+*.mod
+*.zip
+*/_published
+
+# Ignore local copies of game DLLs referenced in csproj (kept in ../dll-copy)
+../dll-copy/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+Icon?
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+*.swp
+
+# Package/lock files
+project.lock.json
+
+# Generated files by tooling
+EnhancementTimers.GeneratedMSBuildEditorConfig.editorconfig
+
+# JetBrains Rider caches
+.idea/
+*.sln.iml
+
+# End of file
